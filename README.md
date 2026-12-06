@@ -48,5 +48,5 @@ why not mention
 <div align="center">
 
 ### [website](https://everm4iva.github.io) • [all projects](https://everm4iva.github.io/p/index.html)
-
+> pls don't copy this [@itsthedede](https://github.com/itsthedede), i will fuck u up.
 </div>
