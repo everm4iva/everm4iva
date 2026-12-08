@@ -28,7 +28,7 @@ This is place is where most of my software stuff live-
 
 **BUT!**
 Getting my way in `Rust, Java & SQL`
-> Sidenote: I am on a active cold-war situation with c/cpp compilers. Don't question it.
+> Sidenote: I am on active cold-war situation with c/cpp compilers. Don't question it.
 
 ---
 
@@ -43,7 +43,7 @@ why not mention
 - **Inspiration pack:**
 `friends/other human creativity`, `potato chips`, `pinterest`, `"people who probably did the same in a different way"`, `random music/drawing`, `"i need it, people need it more"`.
 
-- AI tools: none cuz that's not art.
+- **AI tools:** none cuz that's not art.
 ---
 <div align="center">
 
