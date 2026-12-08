@@ -28,7 +28,7 @@ This is place is where most of my software stuff live-
 
 **BUT!**
 Getting my way in `Rust, Java & SQL`
-> Sidenote: I am ongoing cold-war situation with c/cpp compilers. Don't question it.
+> Sidenote: I am on a active cold-war situation with c/cpp compilers. Don't question it.
 
 ---
 
