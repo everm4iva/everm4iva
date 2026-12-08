@@ -17,7 +17,7 @@ This is place is where most of my software stuff live-
 
 ---
 
-### ★ I rock this languages:
+### ★ I rock these languages:
 `Javascript / CSS / Python`
 
 <p align="left">
