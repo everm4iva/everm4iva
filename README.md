@@ -8,7 +8,7 @@
 ▀▀▀▀▀  ▀▀▀   ▀▀▀  ▀▀▀ ▀▀▀  ▀▀▀    ▀▀ ▀  ▀▀ ▀
 ```
 ### ★ zoe / NotYarazi / everm4iva ★
-"probably... umm.. i forgot the quote"
+"probably dancing around my room"
 </div>
 
 I'm a supa rad **Portuguese** digital artist: building software, art, music and noise for **7+ years**.
@@ -45,6 +45,15 @@ why not mention
 
 - **AI tools:** none cuz that's not art.
 ---
+
+### ★ My actions:
+> I like to help people! Me, my friends and the world in little ways like..
+> Making software that actually gives a fuck about people.
+- No ads, no tracking, no bloatware (or very minimal)
+- Keep dependencies low, documentation and dev experience high.
+- Trying to use AI to help-me though stuff (not enslave it, i still do most of it.. i hate explaining it).
+- and.. put some human passion!
+
 <div align="center">
 
 ### [website](https://everm4iva.github.io) • [all projects](https://everm4iva.github.io/p/index.html)
